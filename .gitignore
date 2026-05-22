@@ -1,0 +1,21 @@
+# dependencias
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# env secretos
+.env.local
+.env.*.local
+
+# datos runtime (gitignored — usar volúmenes persistentes en producción)
+data/
+auth/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# logs
+*.log
